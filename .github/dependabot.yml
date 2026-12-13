@@ -4,3 +4,26 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "gomod"
+    directory: "/go"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "npm"
+    directories:
+      - "/cookbook/nodejs/recipe"
+      - "/nodejs"
+      - "/test/harness"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "nuget"
+    directories:
+      - "/dotnet/src"
+      - "/dotnet/test"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "pip"
+    directories:
+      - "/cookbook/python/recipe"
+      - "/python"
+    schedule:
+      interval: "weekly"
